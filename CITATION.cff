@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+title: "FI Tech Computer Vision Model Cards"
+message: "If you reference these model cards in academic or technical work, please cite as below."
+type: dataset
+authors:
+  - name: "FI Tech Co. Vision Research Team"
+    affiliation: "FI Tech Co., Riyadh, Saudi Arabia"
+    email: "research@fitechco.com"
+repository-code: "https://github.com/fitechco/fitechco-model-cards"
+url: "https://fitechco.com"
+abstract: >-
+  Standardized model cards documenting production computer-vision
+  models deployed by FI Tech across Saudi mega-project sites for
+  PPE detection, perimeter intrusion, fall detection, and defect
+  classification.
+keywords:
+  - computer-vision
+  - construction-safety
+  - PPE-detection
+  - PDPL
+  - Saudi-Arabia
+  - model-cards
+  - responsible-AI
+license: CC-BY-4.0
+version: "2026.05"
+date-released: "2026-05-09"
